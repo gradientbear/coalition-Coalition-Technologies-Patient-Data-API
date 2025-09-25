@@ -1,0 +1,47 @@
+.blood-pressure-chart {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.chart-container {
+  position: relative;
+  height: 300px;
+  width: 100%;
+}
+
+/* Chart.js responsive adjustments */
+.chart-container canvas {
+  max-height: 300px !important;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .blood-pressure-chart {
+    padding: 20px;
+  }
+  
+  .chart-container {
+    height: 250px;
+  }
+  
+  .chart-container canvas {
+    max-height: 250px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .blood-pressure-chart {
+    padding: 15px;
+  }
+  
+  .chart-container {
+    height: 200px;
+  }
+  
+  .chart-container canvas {
+    max-height: 200px !important;
+  }
+}

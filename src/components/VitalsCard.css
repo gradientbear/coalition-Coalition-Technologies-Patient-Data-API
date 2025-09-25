@@ -1,0 +1,115 @@
+.vitals-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #ecf0f1;
+}
+
+.vitals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.vital-item {
+  text-align: center;
+  padding: 20px 15px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vital-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.vital-label {
+  font-size: 12px;
+  color: #6c757d;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.vital-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.vital-unit {
+  font-size: 11px;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+/* Special styling for blood pressure */
+.vital-item:first-child .vital-value {
+  color: #e74c3c;
+}
+
+/* Special styling for heart rate */
+.vital-item:nth-child(2) .vital-value {
+  color: #e67e22;
+}
+
+/* Special styling for temperature */
+.vital-item:nth-child(3) .vital-value {
+  color: #f39c12;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .vitals-card {
+    padding: 20px;
+  }
+  
+  .vitals-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  
+  .vital-item {
+    padding: 15px 10px;
+  }
+  
+  .vital-value {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .vitals-card {
+    padding: 15px;
+  }
+  
+  .vitals-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .vital-item {
+    padding: 12px 8px;
+  }
+  
+  .vital-value {
+    font-size: 18px;
+  }
+  
+  .card-title {
+    font-size: 18px;
+  }
+}
